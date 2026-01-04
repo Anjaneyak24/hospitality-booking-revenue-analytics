@@ -6,7 +6,7 @@
 - [Problem Statement](#problem-statement)
 - [Client Requirements](#client-requirements)
 - [Dataset Details](#dataset-details)
-- [Tools Used 🛠️](#tools-used-🛠️)
+- [Tools Used](#tools-used)
 - [Data Cleaning and Exploratory Data Analysis (EDA)](#data-cleaning-and-exploratory-data-analysis-eda)
 - [Dashboard](#dashboard)
 - [Key Insights](#key-insights)
@@ -85,11 +85,12 @@ Examines cancellation rates and occupancy patterns by lead time, customer type, 
 4️⃣ Booking & ADR Trend Analysis Dashboard:
 Tracks booking volume and Average Daily Rate trends over time to evaluate demand behavior, pricing effectiveness, and seasonality impact.
 
-![Executive Summary](snapshots/Excecutive%20Summary.png)
-![Revenue by Categories](snapshots/Revenue%20by%20Categories.png)
-![Cancellation and Occupancy Analysis](snapshots/Cancellation%20and%20Occupancy%20Analysis.png)
-![Booking and ADR Trend Analysis](snapshots/Booking%20and%20ADR%20Trend%20Analysis.png)
-![Key Insights and Recommendations](snapshots/Key%20Insights%20and%20Recommendations.png)
+![Executive Summary](![Executive Summary](dashboards_snapshots/Excecutive%20Summary.png)
+
+![Revenue by Categories](dashboards_snapshots/Revenue%20by%20Categories.png)
+![Cancellation and Occupancy Analysis](dashboards_snapshots/Cancellation%20and%20Occupancy%20Analysis.png)
+![Booking and ADR Trend Analysis](dashboards_snapshots/Booking%20and%20ADR%20Trend%20Analysis.png)
+![Key Insights and Recommendations](dashboards_snapshots/Key%20Insights%20and%20Recommendations.png)
 
 ## 💡Key Insights
 1️⃣ Revenue seasonality hides occupancy weakness – Mid-year sees ADR & RevPAR spikes from leisure demand, but high lead-time cancellations cut realized occupancy, causing revenue leakage despite strong topline.
@@ -113,7 +114,7 @@ Tracks booking volume and Average Daily Rate trends over time to evaluate demand
 4️⃣ Link dynamic pricing with booking behavior – Charge premiums for short-lead, high-demand stays and give limited early-bird offers only where risk is low.
 5️⃣ Boost off-season with business demand – Use long-stay, MICE, and corporate rate plans to stabilize occupancy and revenue consistency year-round.
 
- ## Tools Used 🛠️
+ ## Tools Used
 
 
 - Python 🐍 (Pandas, NumPy, Seaborn, Matplotlib) – used for Exploratory Data Analysis, correlation and statistical visualizations.
@@ -134,10 +135,7 @@ git clone https://github.com/Anjaneyak24/hospitality-booking-revenue-analytics.g
  - [hospitality_booking_revenue_analytics.pbix](dashboards/hospitality_booking_revenue_analytics.pbix)
 
 4. Click the link below to view Dataset
- - [hotel data1](dataset/hoteldata1.csv)
-
- 5. Click the link below to view all eda and dashboard snapshots
- - [dashboards](dataset/dashboards)
+ - [hotel_data1](dataset/hotel_data1.csv)
 
 ## Author & Contact
 
